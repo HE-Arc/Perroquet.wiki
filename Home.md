@@ -1,2 +1,2 @@
 # Conception
-[Spcifications](https://github.com/HE-Arc/Perroquet/wiki/Specifications)
+[Specifications](https://github.com/HE-Arc/Perroquet/wiki/Specifications)
