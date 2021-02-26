@@ -1,1 +1,2 @@
-Cahier des charges: [https://docs.google.com/document/d/1e8YkVC2zzIxQ3hxMMNxAVdUgouDlIMzsHYUMbSEPgVI/](https://docs.google.com/document/d/1e8YkVC2zzIxQ3hxMMNxAVdUgouDlIMzsHYUMbSEPgVI/)
+# Conception
+[Spcifications](https://github.com/HE-Arc/Perroquet/wiki/Specifications)
