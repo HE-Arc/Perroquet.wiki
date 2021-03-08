@@ -1,20 +1,20 @@
-| Action | URL                     | Options                                                                                          | Details | Implemented |
-|--------|-------------------------|--------------------------------------------------------------------------------------------------|---------|-------------|
-| POST   | /api/messages           | message(required), replyTo(optional)                                                             |         |             |
-| GET    | /api/messages/home      | page(optional), filter(optional)                                                                 |         |             |
-| GET    | /api/messages/discover  | page(optional), filter(optional)                                                                 |         |             |
-| GET    | /api/messages/id        |                                                                                                  |         |             |
-| POST   | /api/like               | messageID(required)                                                                              |         |             |
-| DELETE | /api/like               | messageID(required)                                                                              |         |             |
-| GET    | /api/users/id           |                                                                                                  |         |             |
-| GET    | /api/users/id/messages  | page(optional), filter(optional)                                                                 |         |             |
-| GET    | /api/users/id/settings  |                                                                                                  |         |             |
-| PATCH  | /api/users/id/settings  | mail(optional), username(optional), password(optional), avatar(optional), description (optional) |         |             |
-| GET    | /api/users/id/friends   | page(optional)                                                                                   |         |             |
-| GET    | /api/users/id/followers | page(optional)                                                                                   |         |             |
-| GET    | /api/users/id/follows   | page(optional)                                                                                   |         |             |
-| POST   | /api/follow             | userID(required)                                                                                 |         |             |
-| DELETE | /api/follow             | userID(required)                                                                                 |         |             |
-| POST   | /api/users              | mail(required), username(required), password(required), firstname(required),  lastname(required) |         |             |
-| POST   | /api/users/auth         | username(required), password(required)                                                           |         |             |
-| GET    | /api/users/auth         |                                                                                                  |         |             |
+| Action | URL                     | Options                                                                                          | Auth | Details                                        | Implemented |
+|--------|-------------------------|--------------------------------------------------------------------------------------------------|------|------------------------------------------------|-------------|
+| POST   | /api/messages           | message(required), replyTo(optional)                                                             | yes  | create a message                               |             |
+| GET    | /api/messages/home      | page(optional), filter(optional)                                                                 | yes  | get a message collection designed for users    |             |
+| GET    | /api/messages/discover  | page(optional), filter(optional)                                                                 | no   | get a message collection disigned for everyone |             |
+| GET    | /api/messages/id        |                                                                                                  | no   | get a specific message                         |             |
+| POST   | /api/like               | messageID(required)                                                                              | yes  | like a message                                 |             |
+| DELETE | /api/like               | messageID(required)                                                                              | yes  | unlike a message                               |             |
+| GET    | /api/users/id           |                                                                                                  | no   | get a user profile                             |             |
+| GET    | /api/users/id/messages  | page(optional), filter(optional)                                                                 | no   | get a user message                             |             |
+| GET    | /api/users/id/settings  |                                                                                                  | yes  | get user personnal info                        |             |
+| PATCH  | /api/users/id/settings  | mail(optional), username(optional), password(optional), avatar(optional), description (optional) | yes  | update user personnal info                     |             |
+| GET    | /api/users/id/friends   | page(optional)                                                                                   | yes  | get user friends                               |             |
+| GET    | /api/users/id/followers | page(optional)                                                                                   | yes  | get user followers                             |             |
+| GET    | /api/users/id/follows   | page(optional)                                                                                   | yes  | get user follow                                |             |
+| POST   | /api/follow             | userID(required)                                                                                 | yes  | follow a user                                  |             |
+| DELETE | /api/follow             | userID(required)                                                                                 | yes  | unfollow a user                                |             |
+| POST   | /api/users              | mail(required), username(required), password(required), firstname(required),  lastname(required) | no   | create an account                              |             |
+| POST   | /api/users/auth         | username(required), password(required)                                                           | no   | login                                          |             |
+| GET    | /api/users/auth         |                                                                                                  | yes  | disconnect                                     |             |
