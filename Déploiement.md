@@ -46,19 +46,23 @@ server {
 
     client_max_body_size 4G;
 
-    root /var/www/Perroquet/current/backend/static/;
+    root /var/www/Perroquet/current/frontend/dist;
 
     access_log /var/www/logs/access.log;
     error_log /var/www/logs/error.log;
 
     index index.html index.htm;
 
-    location /static {
+    location / {
+        alias /var/www/Perroquet/current/frontend/dist/; # your Django project's static files - amend as required
+    }
+
+    location /backend/static {
         alias /var/www/Perroquet/current/backend/static; # your Django project's static files - amend as required
     }
 
     # WebSocket
-    location /ws {
+    location /backend/ws {
         proxy_pass http://uwsgi;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header Host $http_host;
@@ -70,7 +74,7 @@ server {
         proxy_set_header Connection $http_connection;
     }
 
-    location / {
+    location /backend/ {
         try_files $uri @wsgi;
     }
 
