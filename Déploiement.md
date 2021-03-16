@@ -54,7 +54,7 @@ server {
     index index.html index.htm;
 
     location / {
-        alias /var/www/Perroquet/current/frontend/dist/; # your Django project's static files - amend as required
+        alias /var/www/Perroquet/current/frontend/dist/;
     }
 
     location /backend/static {
