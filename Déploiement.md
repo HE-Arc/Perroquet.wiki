@@ -106,3 +106,24 @@ module=PerroquetProject.wsgi:application
 ; Logging
 logto=/var/www/logs/uwsgi.log
 ```
+
+# Correction d'une erreur ssl avec la bdd mysql
+dans le fichier `/usr/lib/ssl/openssl.cnf` ajouter:
+
+```
+openssl_conf = default_conf
+
+----reste du fichier----
+
+[ default_conf ]
+
+ssl_conf = ssl_sect
+
+[ssl_sect]
+
+system_default = ssl_default_sect
+
+[ssl_default_sect]
+MinProtocol = TLSv1
+CipherString = DEFAULT:@SECLEVEL=1
+```
