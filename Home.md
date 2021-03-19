@@ -1,4 +1,4 @@
-[Délpoiement](https://github.com/HE-Arc/Perroquet/wiki/Déploiement)
+[Déploiement](https://github.com/HE-Arc/Perroquet/wiki/Déploiement)
 
 # Conception
 [Specifications](https://github.com/HE-Arc/Perroquet/wiki/Specifications)
