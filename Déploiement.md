@@ -1,4 +1,4 @@
-# Déploiement automatique avec capristano
+# Déploiement automatique avec capistrano
 Voir les fichiers suivants:
 * config/deploy.rb
 * config/deploy/production.rb
