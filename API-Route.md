@@ -6,7 +6,7 @@
 | GET    | /api/messages/id        |                                                                                                  | no   | get a specific message                         |             |
 | POST   | /api/like               | messageID(required)                                                                              | yes  | like a message                                 |             |
 | DELETE | /api/like               | messageID(required)                                                                              | yes  | unlike a message                               |             |
-| GET    | /api/users/me           |                                                                                                  | no   | get my user profile  
+| GET    | /api/users/me           |                                                                                                  | yes   | get my user profile  
 | GET    | /api/users/id           |                                                                                                  | no   | get a user profile                             |             |
 | GET    | /api/users/id/messages  | page(optional), filter(optional)                                                                 | no   | get a user message                             |             |
 | GET    | /api/users/id/settings  |                                                                                                  | yes  | get user personnal info                        |             |
