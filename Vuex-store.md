@@ -3,6 +3,8 @@ state:
 |----|----|
 |token|token to use for api|
 |profiles|profiles array|
+|filter|currently set filter|
+|userId|id of current user|
 
 getters:
 |key|content|
@@ -13,6 +15,16 @@ method:
 |name|param|return|
 |---|---|---|
 |login|{username, password}|promise|
-|logout||redirect to index|
+|logout|||
 |register|{username, password, lastname, firstname, email}|promise|
 |getProfile|id|promise containing profile|
+|saveProfile|{id, formdata}|promise|
+|addMessage|formdata|promise|
+|getProfileMessages|profileId|profile containing messages|
+|passwordResetLink|{email}|promise|
+|passwordReset|{password, token}|promise|
+|filter|filter||
+|addLike|messageId|promise|
+|removeLike|messageId|promise|
+|getFolloe|userId|promise containing follows|
+|getFolloer|userID|promise containing followers|
