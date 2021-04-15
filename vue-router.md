@@ -12,4 +12,5 @@
 |/Follow|redirect /Follow/[current user id]|
 |/follower/:pId|Follower|
 |/Follower|redirect /Follower/[current user id]|
-|logout|call logout on store and redirect /|
+|/logout|call logout on store and redirect /|
+|/settings|Settings|
