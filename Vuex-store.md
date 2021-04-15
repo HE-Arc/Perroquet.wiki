@@ -28,3 +28,5 @@ method:
 |removeLike|messageId|promise|
 |getFolloe|userId|promise containing follows|
 |getFolloer|userID|promise containing followers|
+|follow|userID|promise|
+|unFollow|userID|promise|
