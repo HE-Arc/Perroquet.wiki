@@ -29,3 +29,6 @@
 | DELETE | /follow/{id}             |                                                                                 | yes  | unfollow a user                                |      ✅        |
 | POST   | /register              | email(required), username(required), password(required), password2(required), firstname(required),  lastname(required) | no   | create an account                              |    ✅         |
 | POST   | /token         | username(required), password(required)                                                           | no   | login                                          |      ✅       |
+| POST   | /change_password/{id}         | old_password(required), password(required), password2(required)                                                           | yes   | change password                                          |      ✅       |
+| POST   | /password_reset        | email(required)                                                          | yes   | reset password                                          |      ✅       |
+| POST   | /password_reset/confirm        | token(required), password(required)                                                          | yes   | change password after reset                                         |      ✅       |
