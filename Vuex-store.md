@@ -5,6 +5,8 @@ state:
 |profiles|profiles array|
 |filter|currently set filter|
 |userId|id of current user|
+|messages|list of messages|
+|message|parent message of messages|
 
 getters:
 |key|content|
@@ -21,6 +23,7 @@ method:
 |saveProfile|{id, formdata}|promise|
 |addMessage|formdata|promise|
 |getProfileMessages|profileId|profile containing messages|
+|getChildMessages|messageId||
 |passwordResetLink|{email}|promise|
 |passwordReset|{password, token}|promise|
 |filter|filter||
