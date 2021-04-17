@@ -14,8 +14,8 @@
 | GET    | /messages/friends/hot  | page(optional)                                                                | yes  | get a message collection only containing messages from friends filtered by hot |      ✅       |
 | GET    | /messages/friends/top  | page(optional)                                                                 | yes  | get a message collection only containing messages from friends filtered by top |       ✅      |
 | GET    | /messages/id        |                                                                                                  | no   | get a specific message                         |   ✅          |
-| POST   | /like               | messageID(required)                                                                              | yes  | like a message                                 |             |
-| DELETE | /like               | messageID(required)                                                                              | yes  | unlike a message                               |             |
+| POST   | /like/{messageID}               |                                                                               | yes  | like a message                                 |             |
+| DELETE | /like/{messageID}                |                                                                               | yes  | unlike a message                               |             |
 | GET    | /users/me           |                                                                                                  | yes   | get my user profile  
 | GET    | /users/id           |                                                                                                  | no   | get a user profile                             |             |
 | GET    | /users/id/messages  | page(optional), filter(optional)                                                                 | no   | get a user message                             |             |
