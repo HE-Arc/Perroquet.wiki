@@ -54,11 +54,16 @@ server {
     index index.html index.htm;
 
     location / {
-        alias /var/www/Perroquet/current/frontend/dist/;
+	try_files $uri $uri/ /index.html;        
+#alias /var/www/Perroquet/current/frontend/dist/; # your Django project's static files - amend as required
     }
 
-    location /backend/static {
-        alias /var/www/Perroquet/current/backend/static; # your Django project's static files - amend as required
+    location /static {
+        alias /var/www/Perroquet/current/backend/static/; # your Django project's static files - amend as required
+    }
+
+    location /media {
+	alias /var/www/Perroquet/current/backend/media/;
     }
 
     # WebSocket
