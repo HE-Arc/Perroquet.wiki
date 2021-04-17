@@ -1,9 +1,9 @@
 | Action | URL                     | Options                                                                                          | Auth | Details                                        | Implemented |
 |--------|-------------------------|--------------------------------------------------------------------------------------------------|------|------------------------------------------------|-------------|
 | POST   | /messages           | content(required), image(optional), replyTo(optional)                                                             | yes  | create a message                               |             |
-| GET    | /messages/home/new      | page(optional)                                                                | yes  | get a message collection designed for users filtered by new    |             |
-| GET    | /messages/home/hot      | page(optional)                                                                | yes  | get a message collection designed for users filtered by hot |             |
-| GET    | /messages/home/top      | page(optional)                                                                | yes  | get a message collection designed for users filtered by top |             |
+| GET    | /messages/home/new      | page(optional)                                                                | yes  | get a message collection designed for a user filtered by new    |             |
+| GET    | /messages/home/hot      | page(optional)                                                                | yes  | get a message collection designed for a user filtered by hot |             |
+| GET    | /messages/home/top      | page(optional)                                                                | yes  | get a message collection designed for a user filtered by top |             |
 | GET    | /messages/discover  | page(optional), filter(optional)                                                                 | no   | get a message collection disigned for everyone |             |
 | GET    | /messages/id        |                                                                                                  | no   | get a specific message                         |             |
 | POST   | /like               | messageID(required)                                                                              | yes  | like a message                                 |             |
