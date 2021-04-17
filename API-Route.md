@@ -17,17 +17,16 @@
 | POST   | /like/{messageID}               |                                                                               | yes  | like a message                                 |     ✅        |
 | DELETE | /like/{messageID}                |                                                                               | yes  | unlike a message                               |    ✅         |
 | GET    | /users/me           |                                                                                                  | yes   | get my user profile |    ✅         | 
-| GET    | /users/id           |                                                                                                  | no   | get a user profile                             |   ✅          |
-| PATCH  | /users/id  | email(optional), username(required), profile.image(optional), profile.bio(optional), firstname(optional), lastname(optional) | yes  | update user personnal info                     |             |
-| GET    | /users/id/messages  | page(optional)                                                                 | no   | get a user message filtered by new                             |     ✅         |
-| GET    | /users/id/messages/new  | page(optional)                                                                 | no   | get a user message filtered by new                             |     ✅         |
-| GET    | /users/id/messages/hot  | page(optional)                                                                 | no   | get a user message filtered by hot                             |     ✅         |
-| GET    | /users/id/messages/top  | page(optional)                                                                 | no   | get a user message filtered by top                             |     ✅         |
-| GET    | /users/id/friends   | page(optional)                                                                                   | yes  | get user friends                               |             |
-| GET    | /users/id/followers | page(optional)                                                                                   | yes  | get user followers                             |             |
-| GET    | /users/id/follows   | page(optional)                                                                                   | yes  | get user follow                                |             |
-| POST   | /follow             | userID(required)                                                                                 | yes  | follow a user                                  |             |
-| DELETE | /follow             | userID(required)                                                                                 | yes  | unfollow a user                                |             |
+| GET    | /users/{id}           |                                                                                                  | no   | get a user profile                             |   ✅          |
+| PATCH  | /users/{id}  | email(optional), username(required), profile.image(optional), profile.bio(optional), firstname(optional), lastname(optional) | yes  | update user personnal info                     |     ✅        |
+| GET    | /users/{id}/messages  | page(optional)                                                                 | no   | get a user message filtered by new                             |     ✅         |
+| GET    | /users/{id}/messages/new  | page(optional)                                                                 | no   | get a user message filtered by new                             |     ✅         |
+| GET    | /users/{id}/messages/hot  | page(optional)                                                                 | no   | get a user message filtered by hot                             |     ✅         |
+| GET    | /users/{id}/messages/top  | page(optional)                                                                 | no   | get a user message filtered by top                             |     ✅         |
+| GET    | /users/{id}/followers | page(optional)                                                                                   | yes  | get user followers                             |    ✅         |
+| GET    | /users/{id}/follows   | page(optional)                                                                                   | yes  | get user follow                                |    ✅         |
+| POST   | /follow             | following_id(required)                                                                                 | yes  | follow a user                                  |      ✅        |
+| DELETE | /follow/{id}             |                                                                                 | yes  | unfollow a user                                |      ✅        |
 | POST   | /users              | mail(required), username(required), password(required), firstname(required),  lastname(required) | no   | create an account                              |             |
 | POST   | /users/auth         | username(required), password(required)                                                           | no   | login                                          |             |
 | GET    | /users/auth         |                                                                                                  | yes  | disconnect                                     |             |
