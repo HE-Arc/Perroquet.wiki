@@ -21,15 +21,19 @@ method:
 |register|{username, password, lastname, firstname, email}|promise|
 |getProfile|id|promise containing profile|
 |saveProfile|{id, formdata}|promise|
+|changePassword|{id, new, old}|promise|
 |addMessage|formdata|promise|
 |getProfileMessages|profileId|profile containing messages|
 |getChildMessages|messageId||
 |passwordResetLink|{email}|promise|
 |passwordReset|{password, token}|promise|
 |filter|filter||
+|requestDiscover|||
+|requestHome|||
+|requestFriends|||
 |addLike|messageId|promise|
 |removeLike|messageId|promise|
-|getFolloe|userId|promise containing follows|
-|getFolloer|userID|promise containing followers|
+|getFollow|userId|promise containing follows|
+|getFollower|userID|promise containing followers|
 |follow|userID|promise|
 |unFollow|userID|promise|
