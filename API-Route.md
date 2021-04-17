@@ -27,5 +27,5 @@
 | GET    | /users/{id}/follows   | page(optional)                                                                                   | yes  | get user follow                                |    ✅         |
 | POST   | /follow             | following_id(required)                                                                                 | yes  | follow a user                                  |      ✅        |
 | DELETE | /follow/{id}             |                                                                                 | yes  | unfollow a user                                |      ✅        |
-| POST   | /register              | email(required), username(required), password(required), password2(required), firstname(required),  lastname(required) | no   | create an account                              |             |
+| POST   | /register              | email(required), username(required), password(required), password2(required), firstname(required),  lastname(required) | no   | create an account                              |    ✅         |
 | POST   | /token         | username(required), password(required)                                                           | no   | login                                          |      ✅       |
