@@ -1,6 +1,6 @@
 | Action | URL                     | Options                                                                                          | Auth | Details                                        | Implemented |
-|--------|-------------------------|--------------------------------------------------------------------------------------------------|------|------------------------------------------------|-------------|
-| POST   | /messages           | content(required), image(optional), replyTo(optional)                                                             | yes  | create a message                               |       ✅      |
+|--------|-------------------------|--------------------------------------------------------------------------------------------------|------|------------------------------------------------|---|
+| POST   | /messages           | content(required), image(optional), replyTo(optional)                                                             | yes  | create a message                               |       ✅     |
 | GET    | /messages/home     | page(optional)                                                                | yes  | get a message collection designed for a user filtered by new    |             |
 | GET    | /messages/home/new      | page(optional)                                                                | yes  | get a message collection designed for a user filtered by new    |             |
 | GET    | /messages/home/hot      | page(optional)                                                                | yes  | get a message collection designed for a user filtered by hot |             |
