@@ -18,7 +18,7 @@
 | DELETE | /like/{messageID}                |                                                                               | yes  | unlike a message                               |    ✅         |
 | GET    | /users/me           |                                                                                                  | yes   | get my user profile |    ✅         | 
 | GET    | /users/id           |                                                                                                  | no   | get a user profile                             |   ✅          |
-| PATCH  | /users/id  | mail(optional), username(required), password(optional), avatar(optional), description (optional) | yes  | update user personnal info                     |             |
+| PATCH  | /users/id  | email(optional), username(required), profile.image(optional), profile.bio(optional), firstname(optional), lastname(optional) | yes  | update user personnal info                     |             |
 | GET    | /users/id/messages  | page(optional)                                                                 | no   | get a user message filtered by new                             |     ✅         |
 | GET    | /users/id/messages/new  | page(optional)                                                                 | no   | get a user message filtered by new                             |     ✅         |
 | GET    | /users/id/messages/hot  | page(optional)                                                                 | no   | get a user message filtered by hot                             |     ✅         |
