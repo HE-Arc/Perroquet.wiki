@@ -1,14 +1,14 @@
 | Action | URL                     | Options                                                                                          | Auth | Details                                        | Implemented |
 |--------|-------------------------|--------------------------------------------------------------------------------------------------|------|------------------------------------------------|---|
 | POST   | /messages           | content(required), image(optional), replyTo(optional)                                                             | yes  | create a message                               | ✅ |
-| GET    | /messages/home     | page(optional)                                                                | yes  | get a message collection designed for a user filtered by new    |             |
-| GET    | /messages/home/new      | page(optional)                                                                | yes  | get a message collection designed for a user filtered by new    |             |
-| GET    | /messages/home/hot      | page(optional)                                                                | yes  | get a message collection designed for a user filtered by hot |             |
-| GET    | /messages/home/top      | page(optional)                                                                | yes  | get a message collection designed for a user filtered by top |             |
-| GET    | /messages/discover | page(optional)                                                                 | no   | get a message collection disigned for everyone filtered by new |             |
-| GET    | /messages/discover/new | page(optional)                                                                 | no   | get a message collection disigned for everyone filtered by new |             |
-| GET    | /messages/discover/hot  | page(optional)                                                                | no   | get a message collection disigned for everyone filtered by hot |             |
-| GET    | /messages/discover/top  | page(optional)                                                                 | no   | get a message collection disigned for everyone filtered by top |             |
+| GET    | /messages/home     | page(optional)                                                                | yes  | get a message collection designed for a user filtered by new    |      ✅       |
+| GET    | /messages/home/new      | page(optional)                                                                | yes  | get a message collection designed for a user filtered by new    |      ✅       |
+| GET    | /messages/home/hot      | page(optional)                                                                | yes  | get a message collection designed for a user filtered by hot |      ✅       |
+| GET    | /messages/home/top      | page(optional)                                                                | yes  | get a message collection designed for a user filtered by top |      ✅       |
+| GET    | /messages/discover | page(optional)                                                                 | no   | get a message collection disigned for everyone filtered by new |      ✅       |
+| GET    | /messages/discover/new | page(optional)                                                                 | no   | get a message collection disigned for everyone filtered by new |     ✅        |
+| GET    | /messages/discover/hot  | page(optional)                                                                | no   | get a message collection disigned for everyone filtered by hot |      ✅       |
+| GET    | /messages/discover/top  | page(optional)                                                                 | no   | get a message collection disigned for everyone filtered by top |       ✅      |
 | GET    | /messages/id        |                                                                                                  | no   | get a specific message                         |             |
 | POST   | /like               | messageID(required)                                                                              | yes  | like a message                                 |             |
 | DELETE | /like               | messageID(required)                                                                              | yes  | unlike a message                               |             |
