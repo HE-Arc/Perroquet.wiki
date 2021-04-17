@@ -9,4 +9,4 @@
 # Navigation
 [[images/Usecase.png]]
 # BDD
-[[images/db.png]]
+[[images/db.svg]]
