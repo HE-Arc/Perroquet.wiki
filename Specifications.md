@@ -7,7 +7,7 @@ Création d’un mini réseau social permettant la publication de posts publics 
 ## Spécifications : 
 
 * Accès à l'application avec ou sans compte
-* Publication privée ou publique
+* Publication privée ou publique (abandonné en cours de projet)
 * Login avec compte utilisateur permet de voir les publications privées
 * Upload de fichier (image) pour une publication
 * Page affichant les derniers posts publiés publiques ou privés des personnes suivies
