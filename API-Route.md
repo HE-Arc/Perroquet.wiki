@@ -13,7 +13,7 @@
 | GET    | /messages/friends/new | page(optional)                                                                 | yes  | get a message collection only containing messages from friends filtered by new |     ✅        |
 | GET    | /messages/friends/hot  | page(optional)                                                                | yes  | get a message collection only containing messages from friends filtered by hot |      ✅       |
 | GET    | /messages/friends/top  | page(optional)                                                                 | yes  | get a message collection only containing messages from friends filtered by top |       ✅      |
-| GET    | /messages/id        |                                                                                                  | no   | get a specific message                         |             |
+| GET    | /messages/id        |                                                                                                  | no   | get a specific message                         |   ✅          |
 | POST   | /like               | messageID(required)                                                                              | yes  | like a message                                 |             |
 | DELETE | /like               | messageID(required)                                                                              | yes  | unlike a message                               |             |
 | GET    | /users/me           |                                                                                                  | yes   | get my user profile  
