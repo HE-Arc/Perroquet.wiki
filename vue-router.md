@@ -1,7 +1,10 @@
 |route||
 |---|---|
-|/|redirect /index|
-|/index|HelloWorld|
+|/|redirect /discover|
+|/index|redirect /discover|
+|/discover|Discover|
+|/home|Home|
+|/friends|Friends|
 |/signin|Signin|
 |/login|Login|
 |/passwordResetLink|PasswordResetLink|
@@ -14,3 +17,4 @@
 |/Follower|redirect /Follower/[current user id]|
 |/logout|call logout on store and redirect /|
 |/settings|Settings|
+|*|404|
