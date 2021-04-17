@@ -18,12 +18,11 @@
 | DELETE | /like/{messageID}                |                                                                               | yes  | unlike a message                               |    ✅         |
 | GET    | /users/me           |                                                                                                  | yes   | get my user profile |    ✅         | 
 | GET    | /users/id           |                                                                                                  | no   | get a user profile                             |   ✅          |
+| PATCH  | /users/id  | mail(optional), username(required), password(optional), avatar(optional), description (optional) | yes  | update user personnal info                     |             |
 | GET    | /users/id/messages  | page(optional)                                                                 | no   | get a user message filtered by new                             |     ✅         |
 | GET    | /users/id/messages/new  | page(optional)                                                                 | no   | get a user message filtered by new                             |     ✅         |
 | GET    | /users/id/messages/hot  | page(optional)                                                                 | no   | get a user message filtered by hot                             |     ✅         |
 | GET    | /users/id/messages/top  | page(optional)                                                                 | no   | get a user message filtered by top                             |     ✅         |
-| GET    | /users/id/settings  |                                                                                                  | yes  | get user personnal info                        |             |
-| PATCH  | /users/id/settings  | mail(optional), username(optional), password(optional), avatar(optional), description (optional) | yes  | update user personnal info                     |             |
 | GET    | /users/id/friends   | page(optional)                                                                                   | yes  | get user friends                               |             |
 | GET    | /users/id/followers | page(optional)                                                                                   | yes  | get user followers                             |             |
 | GET    | /users/id/follows   | page(optional)                                                                                   | yes  | get user follow                                |             |
